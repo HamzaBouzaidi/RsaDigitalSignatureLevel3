@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RsaProxyApp/RsaProxyApp.csproj" />
+  <Project Path="RsaSignatureShared/RsaSignatureShared.csproj" />
+  <Project Path="RsaSignerApp/RsaSignerApp.csproj" />
+  <Project Path="RsaVerifierApp/RsaVerifierApp.csproj" />
+</Solution>
